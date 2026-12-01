@@ -7,6 +7,11 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- No changes since the last release.
+
+## v1.0.17 - 2026-12-01
+
+- Updated dependencies and refreshed the lockfile.
 - Readded devdeps (c475dd3)
 - removed funding (5229a89)
 
