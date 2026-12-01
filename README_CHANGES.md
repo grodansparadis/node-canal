@@ -11,6 +11,8 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## v1.0.17 - 2026-12-01
 
+- Replaced the external README logo with a locally included, attributed VSCP logo.
+- Excluded local .codacy config from the npm package and git.
 - Updated dependencies and refreshed the lockfile.
 - Readded devdeps (c475dd3)
 - removed funding (5229a89)

@@ -34,3 +34,6 @@
 node_modules
 *.log
 build
+
+# Codacy local config
+.codacy/
