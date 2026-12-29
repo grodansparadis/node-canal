@@ -35,6 +35,16 @@ There are two options for installing node-canal:
     npm install node-canal
 ```
 
+node-canal builds a native module when it is installed. Newer npm versions
+block install scripts that are not approved and only print a warning
+(`install scripts blocked`); `require('node-canal')` then fails with
+"Could not locate the bindings file". Approve node-canal and rebuild:
+
+```bash
+    npm install-scripts approve node-canal
+    npm rebuild
+```
+
 ## Usage
 
 Generally below we use the [Socketcan CANAL driver](https://docs.vscp.org/vscpd/13.1/#/level1_driver_socketcan) to illustrated examples. This driver is chosen because it is easy to use on a system without any extra hardware which means everyone can take it for a test. candump/cansend from the [can-utils](https://github.com/linux-can/can-utils) package is useful tools. Install can-utils with 

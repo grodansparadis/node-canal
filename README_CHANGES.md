@@ -7,8 +7,10 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+## v1.0.18 - 2026-12-29
+
+- README: newer npm versions block install scripts; approve node-canal and rebuild
 - Docs: link to the documentation at the top of the README
-- No changes since the last release.
 
 ## v1.0.17 - 2026-12-01
 
